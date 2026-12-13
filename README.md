@@ -1,5 +1,6 @@
 # FlowDesk
 
+ PROJECT IS BEING 99% VIBECODED (WRITTEN BY AI)
 **A centralized workspace for customer inquiries and order management.**
 
 FlowDesk is a Windows desktop application designed to help small businesses organize customer communication, manage requests, and streamline everyday workflows.
