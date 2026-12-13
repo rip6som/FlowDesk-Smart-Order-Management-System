@@ -1,0 +1,16 @@
+# Virtual environment and Python build files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Local secrets and logs (credentials must never be committed)
+.env
+logs/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

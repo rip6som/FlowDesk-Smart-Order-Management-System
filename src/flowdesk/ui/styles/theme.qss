@@ -1,0 +1,106 @@
+/* FlowDesk dark theme.
+   Colors match the specification. The font is the system UI font
+   so the text stays easy to read. */
+
+* {
+    font-family: "Segoe UI";
+    font-size: 14px;
+    color: #E2E1E4;
+}
+
+QMainWindow,
+QWidget#centralRoot {
+    background: #141313;
+}
+
+QWidget#sidebar {
+    background: #242322;
+    border-right: 1px solid #343230;
+}
+
+QLabel#logoMark {
+    background: #3D646A;
+    color: #E2E1E4;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    qproperty-alignment: AlignCenter;
+}
+
+QLabel#appName {
+    font-size: 16px;
+    font-weight: 650;
+    color: #E2E1E4;
+}
+
+QLabel#appTagline,
+QLabel#statusLabel,
+QLabel#pageSummary,
+QLabel#cardBody {
+    color: #A49FB8;
+    font-size: 13px;
+}
+
+QWidget#connectionStatus {
+    background: #1C1B1A;
+    border: 1px solid #343230;
+    border-radius: 10px;
+}
+
+QLabel#statusDot {
+    color: #A49FB8;
+    font-size: 10px;
+}
+
+QListWidget#sectionList {
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 0;
+}
+
+QListWidget#sectionList::item {
+    background: transparent;
+    color: #A49FB8;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin: 2px 0;
+}
+
+QListWidget#sectionList::item:hover {
+    background: #2E2C2A;
+    color: #E2E1E4;
+}
+
+QListWidget#sectionList::item:selected {
+    background: #314846;
+    color: #E2E1E4;
+}
+
+QWidget#contentPane {
+    background: #141313;
+}
+
+QLabel#pageHeading {
+    font-size: 28px;
+    font-weight: 650;
+    color: #E2E1E4;
+}
+
+QFrame#emptyCard {
+    background: #242322;
+    border: 1px solid #343230;
+    border-radius: 12px;
+}
+
+QLabel#cardTitle {
+    font-size: 16px;
+    font-weight: 650;
+    color: #E2E1E4;
+}
+
+QStatusBar {
+    background: #242322;
+    color: #A49FB8;
+    border-top: 1px solid #343230;
+}

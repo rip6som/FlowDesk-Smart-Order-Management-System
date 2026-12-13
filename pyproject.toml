@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowdesk"
+version = "0.1.0"
+description = "Desktop app that collects and organizes customer requests."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.8",
+]
+
+[project.scripts]
+flowdesk = "flowdesk.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+flowdesk = ["ui/styles/*.qss"]
